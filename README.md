@@ -23,7 +23,7 @@ Players need to fill empty cells with numbers from 1 to 9 while following standa
 - Error Handling: Handles invalid user inputs.
 
 🛠️ Technologies Used
-```
+```text
 Technology| Purpose
 Python 3| Core programming language
 OOP| Application structure
